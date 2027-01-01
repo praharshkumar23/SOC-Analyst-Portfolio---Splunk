@@ -53,7 +53,9 @@
 
 **Scope** — The executive view covers 90,000 normalized records. The 107,700 project total includes the ten foundation datasets. New dashboard previews and timeline cards are offline renderings of simulated data. Original screenshots illustrate earlier lab versions. Live Splunk validation is [pending](tests/README.md). No sample identifies a confirmed real-world incident.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## What This Project Covers
 
@@ -86,7 +88,9 @@ This repository contains **21 Splunk SIEM dashboards**, each with a step-by-step
 
 > 🚨 **Automated Alert Rules** — [5 foundation searches](alerts/savedsearches.conf) · [28 new searches](detections/savedsearches.conf) · [Setup and validation guide](AUTOMATED_ALERT_RULES.md)
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## Dashboard Previews
 
@@ -268,7 +272,9 @@ Expand a view to inspect the panels. The executive dashboard appears above.
 
 Investigate **10.24.60.102** at **13:20 UTC on 14 October 2026**. Follow 14 failed logons through a successful RDP session and a local Administrators group change. The [walkthrough](AUTOMATED_ALERT_RULES.md) includes expected results for the five foundation rules. See [28 additional rules](detections/README.md) for the normalized feeds.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## Skills Demonstrated
 
@@ -283,7 +289,9 @@ Investigate **10.24.60.102** at **13:20 UTC on 14 October 2026**. Follow 14 fail
 | **Alerting** | Scheduled searches, five-minute thresholds, Windows and firewall correlation |
 | **SOC Workflow** | Alert triage mindset, threat hunting queries, incident response playbooks, analyst tips embedded throughout |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## Quick Start
 
@@ -328,7 +336,9 @@ Run [both offline checks](tests/README.md) with Python 3.11+ from the repository
 
 Upload [Windows](data/windows_logs.json) and [firewall](data/firewall_logs.json) logs once with index `main`, sourcetype `_json` and timestamp field `ts`. Choose **All time** for the historical sample. [Validate the rules](AUTOMATED_ALERT_RULES.md) before scheduling them in a lab instance.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## Project Structure
 
@@ -352,7 +362,9 @@ splunk-soc-lab/
 └── .github/workflows/     CI checks
 ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## Prerequisites
 
@@ -362,7 +374,9 @@ splunk-soc-lab/
 | **GeoIP** | Built-in `iplocation` command + `geo_countries` lookup (ships with Splunk) |
 | **Knowledge** | Basic SPL, network protocols (SSH, HTTP, DNS, FTP, SMTP, DHCP), tunneling concepts, AWS basics |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## Data Sources Overview
 
@@ -458,7 +472,9 @@ The [data guide](data/README.md) lists all filenames, host requirements and time
 | `src_zone`, `dest_port` | VPN, 3389 | Session origin and requested service |
 | `src_ip`, `src_port`, `dest_ip` | 10.24.60.102 → 10.24.2.32 | Match the Windows client address, IpPort and server |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## Lab Roadmap
 
@@ -483,7 +499,9 @@ The [data guide](data/README.md) lists all filenames, host requirements and time
 - [x] Threat hunts, response playbooks, replay, app packaging and CI
 - [ ] Record live Splunk acceptance results
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## Contributing
 
@@ -505,7 +523,9 @@ We welcome contributions! Read the full guide: **[`CONTRIBUTING.md`](CONTRIBUTIN
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 ## Part of my SOC Analyst portfolio
 
@@ -523,7 +543,9 @@ The GitHub repositories are arranged by platform and project area for easier nav
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
 
 <div align="center">
 
