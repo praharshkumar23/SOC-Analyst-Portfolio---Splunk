@@ -55,7 +55,7 @@ The emphasis is on work that can be examined and explained: log sources, ingesti
 <details open>
 <summary><strong>Splunk SOC Analyst Lab 2.0 — 21 dashboards and investigation suite</strong></summary>
 
-This Splunk lab suite is integrated into my portfolio under `projects/splunk-soc-lab/`. It includes the guides, sample data, dashboard XML, screenshots, saved searches, scripts, app package, reports, playbooks and tests. Written permission for the incorporated lab content is recorded in [LICENSE.md](LICENSE.md).
+This Splunk lab suite is integrated into my portfolio under `projects/splunk-soc-lab/`. It includes the guides, sample data, dashboard XML, screenshots, saved searches, scripts, app package, reports, playbooks and tests. 
 
 <p align="center">
   <img src="projects/splunk-soc-lab/screenshots/executive-dashboard.png" width="900" alt="SOC executive dashboard preview" />
