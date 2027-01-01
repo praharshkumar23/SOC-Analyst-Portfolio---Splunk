@@ -1,8 +1,6 @@
-# Splunk SOC Lab — project catalogue
+# SOC Project Catalogue — Splunk Lab
 
-The complete Splunk lab collection lives in [`projects/splunk-soc-lab/`](../projects/splunk-soc-lab/). It includes dashboard guides, Simple XML, screenshots, saved searches, scripts, app resources, reports, playbooks, datasets and offline verification suites.
-
-The written permission covering the incorporated lab content is recorded once in [LICENSE.md](../LICENSE.md).
+The Splunk investigation suite is one major collection within my unified SOC portfolio. It lives in [`projects/splunk-soc-lab/`](../projects/splunk-soc-lab/) and includes dashboard guides, Simple XML, screenshots, saved searches, scripts, app resources, reports, playbooks, datasets and offline verification suites. This catalogue sits alongside my [Wazuh investigations, SOC playbooks, CloudLog and focused Splunk projects](PERSONAL-PROJECTS.md).
 
 ## Dashboard catalogue
 
