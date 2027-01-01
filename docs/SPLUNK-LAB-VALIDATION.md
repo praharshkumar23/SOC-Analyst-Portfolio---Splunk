@@ -23,6 +23,10 @@ This page records the offline checks run against the Splunk lab collection inclu
 | Datasets | 19 JSON files and 107,700 records checked |
 | Evidence and documentation | Incident indexes, playbooks, guides and local links checked |
 
+## How to document an outcome or a failure
+
+When a check passes, record the exact test, dataset, expected result and observed result. When it fails, record the symptom, root cause, correction and retest. Use **not tested** or **inconclusive** when evidence is missing; do not convert a pending live-lab check into a pass. The [Investigation Outcomes and Mistake Log](INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md) defines the result labels and provides worked examples.
+
 ## What offline tests do not prove
 
 These checks do not run SPL in a live Splunk search head. They do not verify live indexing, scheduled alert delivery, permissions, deployment compatibility or Splunk AppInspect certification. The included live-lab acceptance checklist should be completed in a dedicated training environment before enabling any schedules. Synthetic records are test fixtures, not evidence of real-world production detections.
