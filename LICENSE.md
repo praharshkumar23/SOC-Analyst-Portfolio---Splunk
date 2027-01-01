@@ -1,58 +1,107 @@
 # Content Ownership, Maintenance, and Usage Policy
 
-This document sets out the ownership, maintenance responsibility, usage terms, and contribution guidelines for the **Splunk SOC Analyst Lab** included in my portfolio under `SOC-Analyst-Portfolio---Splunk/`.
+This document establishes the ownership, maintenance responsibilities, usage terms, and contribution guidelines for the **Splunk SOC Analyst Lab** included in my portfolio under `SOC-Analyst-Portfolio---Splunk/`.
 
-## Ownership and Maintenance
+## 1. Ownership and Maintenance
 
 **Owner and Maintainer:** Praharsh Kumar  
-**Material Covered:** The Splunk SOC Analyst Lab under `
-SOC-Analyst-Portfolio---Splunk/`, including its documentation, lab structure, configurations, navigation, and ongoing updates.  
+**Project:** Splunk SOC Analyst Lab  
+**Material Covered:** The content within `SOC-Analyst-Portfolio---Splunk/`, including its documentation, lab structure, configurations, navigation, and ongoing updates.  
 **Last Updated:** January 1, 2027
 
-I, **Praharsh Kumar**, own, maintain, and present this Splunk SOC Analyst Lab as part of my SOC Analyst portfolio. I am solely responsible for reviewing, updating, improving, and maintaining the lab content, its documentation, and all portfolio-level integrations in this repository.
+I, **Praharsh Kumar**, own, maintain, and present this Splunk SOC Analyst Lab as part of my SOC Analyst portfolio.
 
-## Learning Purpose and Full Resource Usage
+I take full responsibility for reviewing, updating, improving, documenting, and maintaining the lab content and its portfolio-level integrations.
 
-This lab is shared for **learning purposes**. You are encouraged to use this resource fully to study, practice, run hands-on investigations, modify workflows, adapt scenarios, and build on the material for personal learning, research, and non-commercial projects—just give clear credit.
+## 2. Learning Purpose and Resource Usage
 
-### Required Credit
+This lab is shared primarily for **learning and educational purposes**.
 
-* **Name:** Credit **Praharsh Kumar** as the owner and maintainer.
-* **Link:** Include a link to `https://github.com/praharshkumar23` or the exact repository where you accessed this lab.
-* **Changes:** If you edit, expand, or adapt the material, briefly note what changes were made.
-* **Keep Me in CC:** If you share this lab, send feedback, discuss updates, or submit adapted material by email, please keep me in **CC** at `praharshkumar23@gmail.com` so I stay in the loop.
+You are encouraged to explore and use this resource to:
 
-**Example credit line:**
+- Study Splunk and SOC operations.
+- Practice hands-on security investigations.
+- Understand SIEM workflows and detection techniques.
+- Modify and experiment with lab configurations.
+- Adapt scenarios and develop your own investigation workflows.
+- Build personal learning and non-commercial research projects.
+
+You are welcome to use and adapt the covered content, provided appropriate credit is given.
+
+### Required Attribution
+
+If you use or adapt this project, please:
+
+- **Credit:** Acknowledge Praharsh Kumar as the project owner and maintainer.
+- **GitHub:** Include a link to https://github.com/praharshkumar23 or the specific repository.
+- **Modifications:** Briefly mention any significant changes or additions you have made.
+- **Communication:** When sharing this lab, reporting feedback, discussing updates, or submitting adapted material through email, please keep `praharshkumar23@gmail.com` in CC where applicable.
+
+**Example Attribution:**
 
 `Based on the Splunk SOC Analyst Lab by Praharsh Kumar (https://github.com/praharshkumar23)`
 
-### When Prior Permission Is Required
+## 3. Reporting Issues and Contributing Content
 
-Please contact me for written permission before you:
+Contributions, suggestions, technical feedback, and improvements are welcome.
 
-* Use this content in any commercial product, service, paid course, or training program.
-* Redistribute or republish the lab as a standalone package, download, or mirror.
-* Publish or reuse the content without giving credit.
+### Reporting Problems or Issues
 
-Crediting or referencing this lab does not imply my endorsement, sponsorship, or approval.
+If you encounter broken instructions, configuration errors, outdated queries, technical bugs, or documentation issues:
 
-## Reporting Issues and Adding Your Own Content
+- Open an issue in the GitHub repository and mention `@praharshkumar23`.
+- Alternatively, email the details to `praharshkumar23@gmail.com`.
+- Include the affected file or section, error messages, screenshots, and reproduction steps whenever possible.
 
-If you run into any problem while using this lab, or if you want to add your own content and improvements, you are welcome to contribute:
+### Adding Your Own Content
 
-* **Report Problems or Issues:** If you find broken steps, typos, configuration errors, outdated queries, or technical bugs, open an issue in the repository (and tag `@praharshkumar23`) or email the details with **`praharshkumar23@gmail.com` in CC**. Please include what happened, the section or file path affected, and any error output or screenshots that help reproduce it.
-* **Add Your Own Content:** You can add new detection queries, walkthrough notes, troubleshooting tips, datasets, or lab improvements—either by submitting a pull request to the repository or by sharing your additions via email with **`praharshkumar23@gmail.com` in CC**. Clearly describe what you added or updated so it can be reviewed and merged properly.
+You are welcome to suggest or contribute:
 
-All accepted contributions help make this resource more useful for others learning SOC analysis.
+- New Splunk detection queries.
+- Investigation walkthroughs.
+- Troubleshooting guides.
+- Sample datasets and lab scenarios.
+- Configuration improvements.
+- Additional SOC investigation techniques.
 
-## Scope
+You can submit contributions through a GitHub pull request or share them by email.
 
-These terms apply only to the Splunk SOC Analyst Lab content maintained in this repository. They do not alter the licenses or terms of Splunk, Python packages, third-party services, external images, vendor documentation, or other external materials. Review those licenses separately before redistributing any third-party material.
+Please clearly describe your additions and modifications so they can be reviewed before being incorporated into the main project.
 
-## Contact
+All accepted contributions will be acknowledged appropriately.
 
-For permission requests, issue reports, content additions, or attribution questions, reach out to me directly—and keep me in **CC** on any email threads involving this lab:
+## 4. Scope and Third-Party Materials
 
-* **Email (To / CC):** praharshkumar23@gmail.com
-* **LinkedIn:** https://linkedin.com/in/praharshkumar23
-* **GitHub:** https://github.com/praharshkumar23 (`@praharshkumar23`)
+These terms apply to the original and portfolio-level content covered by this policy within `SOC-Analyst-Portfolio---Splunk/`.
+
+Third-party software, Splunk components, Python packages, external services, images, vendor documentation, trademarks, and other external materials remain subject to their respective licenses, copyright provisions, and terms of use.
+
+Users are responsible for reviewing and complying with applicable third-party licensing requirements before redistributing those materials.
+
+Nothing in this policy overrides third-party intellectual property rights or licensing conditions.
+
+## 5. Contact and Communication
+
+For permission requests, technical issues, contributions, feedback, or attribution questions, you can contact me through:
+
+- **Name:** Praharsh Kumar
+- **Email:** praharshkumar23@gmail.com
+- **LinkedIn:** https://linkedin.com/in/praharshkumar23
+- **GitHub:** https://github.com/praharshkumar23
+- **GitHub Username:** @praharshkumar23
+
+For email discussions involving this project, please keep `praharshkumar23@gmail.com` in CC where applicable.
+
+## 6. Final Declaration
+
+This Splunk SOC Analyst Lab is maintained and presented by **Praharsh Kumar** as part of my SOC Analyst portfolio.
+
+I take full responsibility for its ongoing maintenance, documentation, technical improvements, project organization, and portfolio-level development.
+
+The purpose of sharing this resource is to support practical learning, encourage knowledge sharing, and help aspiring SOC analysts develop hands-on cybersecurity skills.
+
+If you find this resource useful, you are welcome to learn from it, contribute improvements, and share feedback while respecting the attribution and third-party licensing requirements outlined above.
+
+---
+
+**Copyright (c) 2027 Praharsh Kumar. All rights reserved.**
