@@ -44,7 +44,7 @@ Build a timeline in UTC. When sources use different timestamp precision or forma
 
 Record evidence that supports suspicious activity and evidence that could support a benign explanation. Useful negative controls include known-good logons, approved administration, expected scanners, normal application errors and legitimate large transfers.
 
-Do not treat an IOC match, a supplied `event_type` label or an ATT&CK mapping as independent proof of compromise.
+Do not treat an IOC match, a supplied event_type label or an ATT&CK mapping as independent proof of compromise.
 
 ## 6. Assess and communicate
 
@@ -65,7 +65,11 @@ Follow the approved incident-response process. An L1 analyst should not isolate 
 
 For real incidents, preserve evidence and route containment decisions to the authorised owner.
 
-## 8. Write the investigation record
+## 8. Separate the technical test result from the case disposition
+
+A search can pass its positive test while the case remains suspicious or inconclusive. A detection-test result describes whether the logic worked against the test data; a case disposition describes what the available evidence says about the activity. Record these separately. Use “not tested” or “inconclusive” when the telemetry or test conditions do not support a conclusion. Do not describe an alert as a confirmed incident or a response as completed unless the evidence supports that statement.
+
+## 9. Write the investigation record
 
 Every case should record:
 
@@ -80,7 +84,7 @@ Every case should record:
 | Limitations | Missing logs, parsing gaps, sample limitations and uncertainty |
 | Next action | Escalation owner, recommended check and approval boundary |
 
-Use the [SOC Analyst Playbooks repository](https://github.com/praharshkumar23/soc-analyst-playbooks) for reusable L1 investigation templates.
+Use the [SOC Analyst Playbooks repository](https://github.com/praharshkumar23/soc-analyst-playbooks) for reusable L1 investigation templates. For this portfolio, use the [case-note template](CASE-NOTE-TEMPLATE.md), [outcome and mistake-log guide](INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md), and [common Splunk troubleshooting checklist](COMMON-SPLUNK-MISTAKES.md).
 
 ---
 
