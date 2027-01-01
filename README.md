@@ -179,7 +179,7 @@ These checks do not require a Splunk server. To perform a live lab, follow the [
 
 ## Project maintenance and responsible use
 
-I maintain this as one SOC Analyst portfolio spanning Splunk, Wazuh, security tooling, research and investigation documentation. The project collection, technical guides, validation notes and portfolio-level integrations are maintained under my GitHub profile. [LICENSE.md](LICENSE.md) is retained as a written permission record for the Splunk lab material.
+I maintain this as one SOC Analyst portfolio spanning Splunk, Wazuh, security tooling, research and investigation documentation. The project collection, technical guides, validation notes and portfolio-level integrations are maintained under my GitHub profile. [LICENSE.md](LICENSE.md) documents portfolio ownership, usage terms and project responsibilities.
 
 All sample attack data is for controlled training. Use isolated systems, avoid real credentials and never run simulations against systems without explicit authorisation.
 
