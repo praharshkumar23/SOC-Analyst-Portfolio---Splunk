@@ -1,14 +1,14 @@
-# Explaining this portfolio in a SOC interview
+# Explaining my SOC Analyst portfolio in an interview
 
-The best walkthrough is specific and evidence-led. Choose one project that you personally implemented, explain the telemetry and query, then state what the evidence did and did not prove.
+The best walkthrough is specific and evidence-led. Choose an investigation you can explain, describe the telemetry and query, then state what the evidence did and did not prove.
 
 ## Suggested 90-second introduction
 
-> I have been building practical SOC skills through separate Splunk and Wazuh home-lab projects. My work focuses on log ingestion and validation, alert triage, SPL searches, Wazuh rules, event correlation, endpoint and network telemetry, and documenting investigation findings. I also maintain CloudLog, an offline-first log triage application, and have completed separate AI security research. I keep the sample datasets and lab results clearly scoped, so I can explain what was tested locally and what has not been validated in production.
+> I have been building a practical SOC Analyst portfolio across Splunk and Wazuh, with supporting projects in threat hunting, incident response, cloud monitoring, phishing analysis, log tooling and AI security. I work on log ingestion and validation, SPL searches, Wazuh rules, event correlation, endpoint and network telemetry, and documenting investigation findings. I also maintain CloudLog, an offline-first log triage application, and have completed research into ten AI attack vectors. I keep test data and lab results clearly scoped, so I can explain what was validated locally and what has not been tested in production.
 
 Adjust this to your real experience and only keep statements you can explain in detail.
 
-## Choose a project and explain it in this order
+## Choose an investigation and explain it in this order
 
 1. **Objective:** What security question were you trying to answer?
 2. **Environment:** Which product, endpoint, data source and lab network did you use?
@@ -19,7 +19,7 @@ Adjust this to your real experience and only keep statements you can explain in 
 7. **Limitations:** What is missing from the dataset or environment? Was the result validated in a live product?
 8. **Next step:** What additional log, enrichment, threshold test or escalation would improve the investigation?
 
-## Strong topics to practise
+## Topics across the portfolio
 
 - SSH failures followed by a successful logon.
 - Windows account and privileged-group changes.
@@ -29,17 +29,24 @@ Adjust this to your real experience and only keep statements you can explain in 
 - Cross-source timelines using authentication, firewall, web and application logs.
 - Cloud audit events and GuardDuty sample findings.
 - Wazuh custom rules, decoders and Logtest.
+- Phishing analysis, email evidence and URL triage.
 - AI application risks such as prompt injection and unsafe tool use.
 
-## Be precise when describing project work
+## How to explain the portfolio structure
 
-- Your own Splunk repositories and Wazuh portfolio are separate pieces of personal project work.
-- The portfolio includes a 21-dashboard Splunk SOC lab collection that I maintain as part of this portfolio. I can explain its dashboards, SPL searches, datasets, reports, playbooks, validation process and the changes made for this portfolio edition. The written permission covering the incorporated lab content is recorded in `LICENSE.md`.
-- Offline unit/fixture tests do not prove that a search runs correctly in a live Splunk environment.
+My SOC work is presented as one portfolio. The GitHub repositories are organised by platform and project area so that dashboards, datasets, screenshots and configuration files stay easy to navigate. Splunk and Wazuh are not competing portfolios; they are two SIEM implementations of related investigation skills. The same evidence-first workflow connects them.
+
+The [SOC project ecosystem index](PERSONAL-PROJECTS.md) connects the Splunk labs, Wazuh investigations, CloudLog, SOC playbooks, roadmap, phishing tools and AI security research.
+
+## Explain outcomes accurately
+
+- A passing offline fixture test does not prove that a search runs correctly in a live Splunk environment.
 - Synthetic sample events do not prove that a real attacker or production incident was observed.
+- A supplied event_type label, IOC match, ATT&CK mapping or severity value is a lead or metadata; validate the raw evidence.
 - If an exercise did not test a response action, do not say the threat was contained.
+- Separate the detection-test result from the incident disposition. A search can pass its positive test while the case remains suspicious or inconclusive.
 
-## How to explain an outcome or a mistake
+## How to explain a mistake
 
 Use a short evidence-led structure:
 
@@ -53,7 +60,7 @@ Use a short evidence-led structure:
 
 Example: “My first search returned no SSH events. I did not immediately change the detection threshold. I checked the time picker, index, source filename and extracted fields. The dashboard used an old source filename that was not in the bundled data directory. I corrected the source reference, reran the search and checked that the expected records were returned. I documented the mismatch and added a repository validation check so the issue would be caught earlier.”
 
-Only use this example when it accurately matches the work you performed and can be supported by the test notes. The integrated lab's regression notes document stale SSH and Apache filenames; the portfolio's [outcome and mistake-log guide](INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md) explains the evidence standard.
+The integrated lab's regression notes document stale SSH and Apache filenames; the [outcome and mistake-log guide](INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md) explains the evidence standard.
 
 Never invent a mistake for an interview. “No implementation error observed during this test” is a valid result. A real limitation—such as missing telemetry, a short sample window or an untested live alert schedule—is worth explaining clearly.
 
