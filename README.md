@@ -7,7 +7,7 @@
 **Praharsh Kumar**  
 SOC Analyst | SIEM Investigations | Detection & Incident Response
 
-[GitHub Profile](https://github.com/praharshkumar23) · [Splunk projects](docs/PERSONAL-PROJECTS.md) · [Separate Wazuh portfolio](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Wazuh)
+[GitHub Profile](https://github.com/praharshkumar23) · [SOC project library](docs/PERSONAL-PROJECTS.md) · [Wazuh investigations](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Wazuh)
 
 </div>
 
@@ -15,9 +15,9 @@ SOC Analyst | SIEM Investigations | Detection & Incident Response
 
 ## About this portfolio
 
-This is the **Splunk-first edition** of my SOC Analyst portfolio. It brings together my own Splunk labs, log-analysis projects, SIEM tooling and investigation work, while keeping my Wazuh portfolio as a separate companion repository.
+This is my **unified SOC Analyst portfolio**. It brings my Splunk, Wazuh, SIEM engineering, log-analysis, incident investigation, threat-hunting, cloud-security, automation and AI-security work into one connected body of work.
 
-The portfolio brings together my Splunk and Wazuh investigations, security tooling, research and an integrated Splunk SOC lab collection with dashboards, datasets, hunt queries, investigation reports, response playbooks and an installable app. The incorporated Splunk lab content is included with written permission; the permission record is kept in [LICENSE.md](LICENSE.md). My independently maintained repositories are linked separately so their project histories, evidence and implementation details remain easy to review.
+The portfolio includes 21 Splunk dashboards, SIEM searches, 7 investigation reports, 51 threat hunts, 10 response playbooks, Wazuh endpoint and network investigations, CloudLog, phishing-analysis tools, log-generation utilities and my AI security research. I organise the material into focused GitHub repositories so each platform and project area is easy to navigate, but they all form one portfolio under my name. I maintain, document and continuously improve this combined project library.
 
 The emphasis is on work that can be examined and explained: log sources, ingestion, SPL searches, detections, dashboards, evidence, analyst decisions, limitations and troubleshooting.
 
@@ -31,8 +31,8 @@ The emphasis is on work that can be examined and explained: log sources, ingesti
 | Response guidance | 10 tabletop response playbooks |
 | Sample data | 19 synthetic datasets, 107,700 records |
 | Detection mapping | 27 feed-specific rules mapped to 18 ATT&CK technique or sub-technique IDs, plus a cross-source risk analytic |
-| Personal Splunk work | 8 separately maintained Splunk / SIEM repositories |
-| Wazuh work | 12-project companion portfolio: 11 investigations and CloudLog documentation |
+| Splunk and SIEM projects | 8 focused repositories covering authentication, DNS, HTTP, correlation, cloud findings, log generation and multi-SIEM labs |
+| Wazuh investigations | 12 project areas: 11 SOC investigations and CloudLog documentation |
 | Additional work | CloudLog, SOC playbooks, SOC roadmap and AI security research |
 
 <sub>Counts above describe the integrated Splunk lab suite and linked portfolio material. They do not represent live production telemetry or validated real-world detection performance.</sub>
@@ -42,14 +42,14 @@ The emphasis is on work that can be examined and explained: log sources, ingesti
 | Start point | What it contains |
 |---|---|
 | [Project catalogue](docs/PROJECT-CATALOG.md) | All 21 dashboard areas, reports, hunts and playbooks in the included Splunk lab |
-| [My personal projects](docs/PERSONAL-PROJECTS.md) | My own Splunk repositories, Wazuh portfolio, CloudLog and related work |
+| [SOC project library](docs/PERSONAL-PROJECTS.md) | Unified index of my Splunk, Wazuh, CloudLog, phishing, SIEM and research projects |
 | [Analyst workflow](docs/ANALYST-WORKFLOW.md) | A repeatable alert-triage and investigation process |
 | [Investigation outcomes and mistake log](docs/INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md) | How I validate results, classify outcomes, find root causes and document lessons |
 | [SOC investigation note template](docs/CASE-NOTE-TEMPLATE.md) | A reusable case report and shift-handoff format |
 | [Common Splunk mistakes](docs/COMMON-SPLUNK-MISTAKES.md) | Troubleshooting checklist for fields, indexes, time ranges, counts and detections |
 | [Splunk ↔ Wazuh crosswalk](docs/SPLUNK-WAZUH-CROSSWALK.md) | How the same SOC workflow is implemented across both SIEM platforms |
 | [Interview walkthrough](docs/PORTFOLIO-INTERVIEW-GUIDE.md) | How to explain the work accurately and defend the technical decisions |
-| [AI Security Research](docs/AI-SECURITY-RESEARCH.md) | Summary of my separate research into ten AI attack vectors |
+| [AI Security Research](docs/AI-SECURITY-RESEARCH.md) | My research into ten AI attack vectors and their SOC implications |
 | [Splunk lab validation](docs/SPLUNK-LAB-VALIDATION.md) | Offline test results, coverage and deployment limitations |
 | [Create the GitHub repository](docs/CREATE-GITHUB-REPOSITORY.md) | Steps to publish this bundle as a new repository |
 
@@ -92,9 +92,9 @@ This Splunk lab suite is integrated into my portfolio under `projects/splunk-soc
 
 </details>
 
-## My own Splunk and SIEM projects
+## SOC project library — Splunk, SIEM and investigations
 
-These are my separately maintained repositories. They remain in their own repositories, so their individual READMEs, datasets, evidence and history remain available at their original locations.
+These projects cover the day-to-day SOC investigation areas in this portfolio. Their focused repositories hold the detailed walkthroughs, datasets, screenshots and evidence; this master portfolio connects them into one learning and investigation workflow.
 
 | Project | Focus |
 |---|---|
@@ -107,17 +107,17 @@ These are my separately maintained repositories. They remain in their own reposi
 | [SIEM Log Generator](https://github.com/praharshkumar23/SIEM-Log-Generator) | Synthetic event generation for SIEM ingestion and search practice |
 | [Multi-SIEM SOC Lab — 5 VM Environment](https://github.com/praharshkumar23/Multi-SIEM-SOC-Lab-5-VM-Environment-) | Multi-platform SIEM setup and controlled SOC lab architecture |
 
-See the full [personal project index](docs/PERSONAL-PROJECTS.md) for additional tooling and cross-project relationships.
+Use the [SOC project library](docs/PERSONAL-PROJECTS.md) to navigate the full collection and see how the investigations, tools and workflows connect.
 
-## Wazuh portfolio — separate companion repository
+## Wazuh investigations and endpoint monitoring
 
-My Wazuh-focused portfolio remains separate:
+My Wazuh investigation collection covers endpoint, identity, network and host-based monitoring. The platform-focused project pages are organised in the Wazuh repository:
 
 **[SOC Analyst Portfolio — Wazuh](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Wazuh)**
 
 It contains 12 documented projects: 11 home-lab SOC investigations and the CloudLog offline log-triage project documentation. The work covers SSH brute-force detection, privileged activity, file integrity monitoring, Suricata, Windows Sysmon, phishing simulation, IOC hunting, Windows security monitoring, incident forensics and Active Directory security monitoring.
 
-Keeping Splunk and Wazuh in separate repositories makes each platform's configurations, screenshots and evidence easier to review. The crosswalk in this portfolio explains how their investigation workflows relate without pretending their rules or schemas are interchangeable.
+Splunk and Wazuh are two parts of the same SOC workflow in this portfolio. Their detailed configurations are stored in platform-focused repositories for easier navigation, while the [cross-SIEM guide](docs/SPLUNK-WAZUH-CROSSWALK.md) connects the investigation methods and explains where their rules, fields and schemas differ.
 
 ## Additional work and research
 
@@ -125,7 +125,7 @@ Keeping Splunk and Wazuh in separate repositories makes each platform's configur
 - **[SOC Analyst Playbooks](https://github.com/praharshkumar23/soc-analyst-playbooks)** — investigation workflows, L1 playbooks, interview practice and reusable triage templates.
 - **[SOC Analyst Roadmap 2026](https://github.com/praharshkumar23/Soc-analyst-roadmap-2026-)** — structured learning guides and project exercises.
 - **[PhishTriage-Pro](https://github.com/praharshkumar23/PhishTriage-Pro)** — phishing-analysis and triage tooling.
-- **AI Security Research** — my separate research paper covering ten AI attack vectors, including jailbreaks, prompt injection, indirect prompt injection, Markdown exfiltration, SSRF via AI browsing, RAG poisoning, sandbox boundary testing, multimodal injection, insecure tool use and training-data extraction. [Research overview](docs/AI-SECURITY-RESEARCH.md).
+- **AI Security Research** — my research covering ten AI attack vectors, including jailbreaks, prompt injection, indirect prompt injection, Markdown exfiltration, SSRF via AI browsing, RAG poisoning, sandbox boundary testing, multimodal injection, insecure tool use and training-data extraction. [Research overview](docs/AI-SECURITY-RESEARCH.md).
 
 ## How I approach an investigation
 
@@ -177,9 +177,9 @@ These checks do not require a Splunk server. To perform a live lab, follow the [
     └── validate.yml
 ```
 
-## Permission record and responsible use
+## Project maintenance and responsible use
 
-The Splunk lab collection is maintained as part of this portfolio under `projects/splunk-soc-lab/`. The written permission covering the incorporated content is documented in [LICENSE.md](LICENSE.md). The rest of the portfolio contains my own projects and research, with links to their original repositories and evidence.
+I maintain this as one SOC Analyst portfolio spanning Splunk, Wazuh, security tooling, research and investigation documentation. The project collection, technical guides, validation notes and portfolio-level integrations are maintained under my GitHub profile. [LICENSE.md](LICENSE.md) is retained as a written permission record for the Splunk lab material.
 
 All sample attack data is for controlled training. Use isolated systems, avoid real credentials and never run simulations against systems without explicit authorisation.
 
