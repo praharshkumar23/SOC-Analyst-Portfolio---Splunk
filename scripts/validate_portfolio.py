@@ -36,9 +36,9 @@ for path in required:
 if (ROOT / "LICENSE").exists() or (LAB / "LICENSE").exists():
     fail("obsolete standalone LICENSE file should not remain in this permission-updated bundle")
 
-permission_text = (ROOT / "LICENSE.md").read_text(encoding="utf-8")
-if "Permission provider:" not in permission_text or "Permission recipient:" not in permission_text or "without restrictions" not in permission_text:
-    fail("written permission record is incomplete")
+license_text = (ROOT / "LICENSE.md").read_text(encoding="utf-8")
+if "# Content Ownership and Usage License" not in license_text or "Copyright (c) 2027 Praharsh Kumar" not in license_text:
+    fail("portfolio ownership and usage document is incomplete")
 
 datasets = list((LAB / "data").glob("*.json"))
 dashboards = list((LAB / "xml").glob("*.xml"))
@@ -87,4 +87,4 @@ print(f"- Markdown files scanned: {len(md_files)}")
 print(f"- Local file/image links checked: {checked_links}")
 print(f"- Dashboard XML files: {len(dashboards)}")
 print(f"- Synthetic dataset files: {len(datasets)} ({record_count:,} records)")
-print("- Single LICENSE.md written-permission record: present")
+print("- Portfolio ownership and usage document: present")
