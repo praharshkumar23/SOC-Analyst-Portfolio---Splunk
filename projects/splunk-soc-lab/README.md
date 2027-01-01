@@ -27,9 +27,9 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+---
 
-## 🚀 SOC Analyst Lab 2.0
+## Lab Overview
 
 ![Offline Validation](https://img.shields.io/badge/Validation-Offline%20tests%20included-blue)
 ![Hunts](https://img.shields.io/badge/Threat_Hunts-51-168CE0)
@@ -88,7 +88,7 @@ This repository contains **21 Splunk SIEM dashboards**, each with a step-by-step
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="30"> Dashboard Previews
+## Dashboard Previews
 
 ### ✨ Version 2.0 previews
 
@@ -515,7 +515,7 @@ The GitHub repositories are arranged by platform and project area for easier nav
 
 **Portfolio navigation:** [Main SOC Analyst Portfolio](../../README.md) · [SOC project ecosystem](../../docs/PERSONAL-PROJECTS.md) · [Analyst workflow](../../docs/ANALYST-WORKFLOW.md) · [Splunk–Wazuh crosswalk](../../docs/SPLUNK-WAZUH-CROSSWALK.md) · [Investigation outcomes and mistake log](../../docs/INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md)
 
-## 💀 Threat Coverage Matrix
+## MITRE ATT&CK Threat Coverage
 
 [Explore the 27 rule mappings](mitre-attack/README.md) · [Coverage dashboard](COVERAGE_DASHBOARD.md)
 
@@ -527,7 +527,8 @@ The GitHub repositories are arranged by platform and project area for easier nav
 
 <div align="center">
 
-<p align="center"><strong>Splunk SOC Analyst Lab 2.0</strong> · 21 dashboards · 107,700 synthetic events · Cloud and on-prem telemetry</p>
+<p align="center"><strong>Splunk SOC Analyst Lab 2.0</strong> · Maintained by <a href="https://github.com/praharshkumar23">Praharsh Kumar</a></p>
+<p align="center">21 dashboards · 107,700 synthetic events · Cloud and on-prem telemetry</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=80&section=footer" width="100%" />
 
