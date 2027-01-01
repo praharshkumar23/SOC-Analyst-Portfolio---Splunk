@@ -44,6 +44,9 @@ The emphasis is on work that can be examined and explained: log sources, ingesti
 | [Project catalogue](docs/PROJECT-CATALOG.md) | All 21 dashboard areas, reports, hunts and playbooks in the included Splunk lab |
 | [My personal projects](docs/PERSONAL-PROJECTS.md) | My own Splunk repositories, Wazuh portfolio, CloudLog and related work |
 | [Analyst workflow](docs/ANALYST-WORKFLOW.md) | A repeatable alert-triage and investigation process |
+| [Investigation outcomes and mistake log](docs/INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md) | How I validate results, classify outcomes, find root causes and document lessons |
+| [SOC investigation note template](docs/CASE-NOTE-TEMPLATE.md) | A reusable case report and shift-handoff format |
+| [Common Splunk mistakes](docs/COMMON-SPLUNK-MISTAKES.md) | Troubleshooting checklist for fields, indexes, time ranges, counts and detections |
 | [Splunk ↔ Wazuh crosswalk](docs/SPLUNK-WAZUH-CROSSWALK.md) | How the same SOC workflow is implemented across both SIEM platforms |
 | [Interview walkthrough](docs/PORTFOLIO-INTERVIEW-GUIDE.md) | How to explain the work accurately and defend the technical decisions |
 | [AI Security Research](docs/AI-SECURITY-RESEARCH.md) | Summary of my separate research into ten AI attack vectors |
@@ -135,7 +138,7 @@ Keeping Splunk and Wazuh in separate repositories makes each platform's configur
 7. Recommend escalation or containment within the analyst's authority.
 8. Record the query, evidence, conclusion, limitations and next action.
 
-The full [analyst workflow](docs/ANALYST-WORKFLOW.md) is intended to be reusable across Splunk, Wazuh and other SIEM tools.
+The full [analyst workflow](docs/ANALYST-WORKFLOW.md) is intended to be reusable across Splunk, Wazuh and other SIEM tools. Use the [outcome and mistake log](docs/INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md) to document expected versus observed results, root causes, corrections and residual limitations; use the [case-note template](docs/CASE-NOTE-TEMPLATE.md) for repeatable evidence records and handoffs. The [common Splunk mistakes guide](docs/COMMON-SPLUNK-MISTAKES.md) provides a practical troubleshooting order.
 
 ## Run the included offline checks
 
@@ -157,6 +160,9 @@ These checks do not require a Splunk server. To perform a live lab, follow the [
 ├── docs/
 │   ├── AI-SECURITY-RESEARCH.md
 │   ├── ANALYST-WORKFLOW.md
+│   ├── INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md
+│   ├── CASE-NOTE-TEMPLATE.md
+│   ├── COMMON-SPLUNK-MISTAKES.md
 │   ├── PERSONAL-PROJECTS.md
 │   ├── PORTFOLIO-INTERVIEW-GUIDE.md
 │   ├── PROJECT-CATALOG.md
