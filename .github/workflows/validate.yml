@@ -1,0 +1,27 @@
+name: Validate SOC Analyst Portfolio
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate portfolio structure and local links
+        run: python scripts/validate_portfolio.py
+      - name: Validate foundation lab fixtures and searches
+        run: python projects/splunk-soc-lab/tests/verify_lab.py
+      - name: Validate dashboards, package, hunts, evidence and replay
+        run: python projects/splunk-soc-lab/tests/verify_v2.py

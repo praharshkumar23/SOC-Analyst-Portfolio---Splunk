@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local replay / generated files
+replay-output/
+soc-fresh/
+soc-variant/
+soc-yesterday/
+soc-rdp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local logs and temporary archives
+*.log
+*.tmp
+*.bak
