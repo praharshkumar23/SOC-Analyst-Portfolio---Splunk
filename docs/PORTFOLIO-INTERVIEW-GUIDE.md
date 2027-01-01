@@ -39,6 +39,24 @@ Adjust this to your real experience and only keep statements you can explain in 
 - Synthetic sample events do not prove that a real attacker or production incident was observed.
 - If an exercise did not test a response action, do not say the threat was contained.
 
+## How to explain an outcome or a mistake
+
+Use a short evidence-led structure:
+
+1. **Expected:** What did you think should happen?
+2. **Observed:** What did the logs or tests actually show?
+3. **Gap:** What did not match, or what could not be proven?
+4. **Cause:** How did you isolate the root cause?
+5. **Fix:** What did you change?
+6. **Retest:** Which positive and negative controls did you rerun?
+7. **Residual risk:** What remains untested?
+
+Example: “My first search returned no SSH events. I did not immediately change the detection threshold. I checked the time picker, index, source filename and extracted fields. The dashboard used an old source filename that was not in the bundled data directory. I corrected the source reference, reran the search and checked that the expected records were returned. I documented the mismatch and added a repository validation check so the issue would be caught earlier.”
+
+Only use this example when it accurately matches the work you performed and can be supported by the test notes. The integrated lab's regression notes document stale SSH and Apache filenames; the portfolio's [outcome and mistake-log guide](INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md) explains the evidence standard.
+
+Never invent a mistake for an interview. “No implementation error observed during this test” is a valid result. A real limitation—such as missing telemetry, a short sample window or an untested live alert schedule—is worth explaining clearly.
+
 ## Questions to prepare for
 
 - Why did you choose this index, sourcetype and time range?
