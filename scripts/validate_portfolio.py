@@ -20,6 +20,9 @@ required = [
     ROOT / "docs" / "SPLUNK-LAB-VALIDATION.md",
     ROOT / "docs" / "PERSONAL-PROJECTS.md",
     ROOT / "docs" / "ANALYST-WORKFLOW.md",
+    ROOT / "docs" / "INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md",
+    ROOT / "docs" / "CASE-NOTE-TEMPLATE.md",
+    ROOT / "docs" / "COMMON-SPLUNK-MISTAKES.md",
     ROOT / "docs" / "SPLUNK-WAZUH-CROSSWALK.md",
     
     LAB / "README.md",
