@@ -6,7 +6,7 @@ Use the [project catalogue](../docs/PROJECT-CATALOG.md) to navigate the dashboar
 
 This collection connects with the rest of my SOC work: [Wazuh investigations](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Wazuh), [SOC Analyst Playbooks](https://github.com/praharshkumar23/soc-analyst-playbooks), [CloudLog](https://github.com/praharshkumar23/CloudLog), and my focused [Splunk / SIEM investigation projects](../docs/PERSONAL-PROJECTS.md). The focused repositories are organised by platform and topic; together they form one portfolio.
 
-The written permission for the Splunk lab material is recorded in the portfolio's [LICENSE.md](../LICENSE.md).
+The portfolio's ownership and usage terms are documented in [LICENSE.md](../LICENSE.md).
 
 ---
 
