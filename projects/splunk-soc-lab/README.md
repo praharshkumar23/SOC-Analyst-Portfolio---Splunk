@@ -517,9 +517,13 @@ We welcome contributions! Read the full guide: **[`CONTRIBUTING.md`](CONTRIBUTIN
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## Portfolio integration
+## Part of my SOC Analyst portfolio
 
-This Splunk SOC lab collection is included in Praharsh Kumar’s SOC Analyst Portfolio. Portfolio navigation, integration and supporting documentation are maintained by [Praharsh Kumar](https://github.com/praharshkumar23). The written permission for the incorporated lab content is documented in the portfolio-level [LICENSE.md](../../LICENSE.md).
+This Splunk lab is the Splunk engineering and investigation area of my unified SOC Analyst portfolio. It connects with the Wazuh investigations, SOC playbooks, CloudLog, phishing analysis, cloud-security exercises and AI security research documented across the same portfolio.
+
+The GitHub repositories are arranged by platform and project area for easier navigation. The work is presented as one connected portfolio, with a consistent evidence-first investigation method, validation standard and documentation style.
+
+**Portfolio navigation:** [Main SOC Analyst Portfolio](../../README.md) · [SOC project ecosystem](../../docs/PERSONAL-PROJECTS.md) · [Analyst workflow](../../docs/ANALYST-WORKFLOW.md) · [Splunk–Wazuh crosswalk](../../docs/SPLUNK-WAZUH-CROSSWALK.md) · [Investigation outcomes and mistake log](../../docs/INVESTIGATION-OUTCOMES-AND-MISTAKE-LOG.md)
 
 ## 💀 Threat Coverage Matrix
 
@@ -536,10 +540,6 @@ This Splunk SOC lab collection is included in Praharsh Kumar’s SOC Analyst Por
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" />
 
 <p align="center"><strong>Splunk SOC Analyst Lab 2.0</strong> · 21 dashboards · 107,700 synthetic events · Cloud and on-prem telemetry</p>
-
-![Permission](https://img.shields.io/badge/Content-Permission%20Recorded-2563EB?style=flat-square)
-
-**Permission record:** See the portfolio-level [LICENSE.md](../../LICENSE.md).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=80&section=footer" width="100%" />
 
