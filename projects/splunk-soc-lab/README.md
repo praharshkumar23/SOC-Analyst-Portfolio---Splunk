@@ -1,39 +1,29 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=200&section=header&text=Splunk%20SIEM%20-%20SOC%20Analyst%20Lab%202.0&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=SSH%20%7C%20Web%20%7C%20DNS%20%7C%20FTP%20%7C%20SMTP%20%7C%20DHCP%20%7C%20Tunnel%20%7C%20AWS%20GuardDuty%20%7C%20Windows%20%7C%20Firewall&descSize=14&descAlignY=55&descColor=00F5FF" width="100%" />
-
 <div align="center">
 
-<img src="https://media.giphy.com/media/077i6AULCXc0FKTj9s/giphy.gif" width="100" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:0EA5E9&height=190&section=header&text=Praharsh%20Kumar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Splunk%20SOC%20Analyst%20Lab%20%7C%20Detection%20%7C%20Investigation&descAlignY=60&descSize=15" width="100%" alt="Praharsh Kumar — Splunk SOC Analyst Lab" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=120&lines=%F0%9F%9B%A1%EF%B8%8F+Splunk+SIEM+%E2%80%94+SOC+Analyst+Lab;21+Dashboards+%7C+Threat+Detection+%7C+Cloud+Security" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Splunk+SIEM+%7C+SPL+Investigations;Detection+Engineering+%7C+Threat+Hunting;Incident+Reports+%7C+Response+Playbooks;Wazuh+%7C+Cloud+Security+%7C+AI+Security" alt="Splunk SOC Analyst focus areas" />
 
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="400">
+### Splunk SOC Analyst Lab 2.0
 
-<br/>
+**Praharsh Kumar** · SOC Analyst Portfolio
 
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![SIEM](https://img.shields.io/badge/SIEM-Dashboard-blue?style=for-the-badge)
-![SOC](https://img.shields.io/badge/SOC-Analyst-red?style=for-the-badge)
-![SSH](https://img.shields.io/badge/SSH-Brute_Force-green?style=for-the-badge)
-![Apache](https://img.shields.io/badge/Apache-Web_Traffic-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![DNS](https://img.shields.io/badge/DNS-Log_Analysis-4FC3F7?style=for-the-badge)
-![FTP](https://img.shields.io/badge/FTP-Log_Analysis-66BB6A?style=for-the-badge)
-![SMTP](https://img.shields.io/badge/SMTP-Phishing_Detection-FF7043?style=for-the-badge)
-![DHCP](https://img.shields.io/badge/DHCP-Rogue_Device-AB47BC?style=for-the-badge)
-![Tunnel](https://img.shields.io/badge/Tunnel-Covert_Channel-FFA726?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-GuardDuty-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-Event_Log-168CE0?style=for-the-badge)
-![Firewall](https://img.shields.io/badge/Firewall-Log_Analysis-FF8C32?style=for-the-badge)
-![Alerts](https://img.shields.io/badge/Scheduled_Alerts-33-CE4052?style=for-the-badge)
-![SPL](https://img.shields.io/badge/SPL-Queries-orange?style=for-the-badge)
+[Portfolio Home](../../README.md) · [GitHub Profile](https://github.com/praharshkumar23) · [Project Catalogue](../../docs/PROJECT-CATALOG.md) · [SOC Project Library](../../docs/PERSONAL-PROJECTS.md)
 
-**Investigate a suspicious session from VPN admission to Windows group membership, trace an invoice lure across three sensors, or examine file impact on a shared server. Each case includes a query, evidence and a response plan.**
+[Wazuh Investigations](https://github.com/praharshkumar23/SOC-Analyst-Portfolio---Wazuh) · [SOC Analyst Playbooks](https://github.com/praharshkumar23/soc-analyst-playbooks) · [CloudLog](https://github.com/praharshkumar23/CloudLog)
 
 <br/>
 
-<img src="https://img.shields.io/badge/📊_Total_Events-107,700-00F5FF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🖥️_Dashboards-21-FF6B6B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/📝_Lab_Guides-22-66BB6A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/☁️_Cloud-AWS_GuardDuty-FF9900?style=for-the-badge" />
+![Splunk](https://img.shields.io/badge/Splunk-SIEM-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![SPL](https://img.shields.io/badge/SPL-Investigations-2563EB?style=for-the-badge)
+![Dashboards](https://img.shields.io/badge/Dashboards-21-0F766E?style=for-the-badge)
+![Threat Hunts](https://img.shields.io/badge/Threat_Hunts-51-7C3AED?style=for-the-badge)
+![Incident Reports](https://img.shields.io/badge/Incident_Reports-7-B45309?style=for-the-badge)
+![Playbooks](https://img.shields.io/badge/Response_Playbooks-10-0F766E?style=for-the-badge)
+
+<sub>21 dashboards · 19 synthetic datasets · 107,700 sample records · 33 saved searches</sub>
+
+**A practical Splunk investigation lab covering authentication, network, web, Windows, endpoint, email and cloud telemetry — with SPL searches, dashboards, evidence, threat hunts and response guidance.**
 
 </div>
 
@@ -65,7 +55,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="30"> What This Project Covers
+## What This Project Covers
 
 This repository contains **21 Splunk SIEM dashboards**, each with a step-by-step lab guide, SPL queries, importable XML and sample data. The [alert lab](AUTOMATED_ALERT_RULES.md) connects Windows logons to firewall decisions. The two overview dashboards reuse data and lookups.
 
@@ -280,7 +270,7 @@ Investigate **10.24.60.102** at **13:20 UTC on 14 October 2026**. Follow 14 fail
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> Skills Demonstrated
+## Skills Demonstrated
 
 | Category | Skills |
 |----------|--------|
@@ -295,7 +285,7 @@ Investigate **10.24.60.102** at **13:20 UTC on 14 October 2026**. Follow 14 fail
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="25"> Quick Start
+## Quick Start
 
 ### Option 1 — Follow the Step-by-Step Guide
 
@@ -340,7 +330,7 @@ Upload [Windows](data/windows_logs.json) and [firewall](data/firewall_logs.json)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/fwbZnTftCXVocKzfxR/giphy.gif" width="30"> Project Structure
+## Project Structure
 
 ```
 splunk-soc-lab/
@@ -364,7 +354,7 @@ splunk-soc-lab/
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25"> Prerequisites
+## Prerequisites
 
 | Requirement | Details |
 |-------------|---------|
@@ -374,7 +364,7 @@ splunk-soc-lab/
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/l46Cy1rHbQ92uuLXa/giphy.gif" width="30"> Data Sources Overview
+## Data Sources Overview
 
 The [data guide](data/README.md) lists all filenames, host requirements and timestamp settings, including the nine new normalized feeds.
 
@@ -470,7 +460,7 @@ The [data guide](data/README.md) lists all filenames, host requirements and time
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="30"> Roadmap
+## Lab Roadmap
 
 - [x] SSH Log Analysis Dashboard + Guide
 - [x] Web Traffic Analysis Dashboard + Guide
@@ -495,7 +485,7 @@ The [data guide](data/README.md) lists all filenames, host requirements and time
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> Contributing
+## Contributing
 
 We welcome contributions! Read the full guide: **[`CONTRIBUTING.md`](CONTRIBUTING.md)**
 
@@ -511,7 +501,7 @@ We welcome contributions! Read the full guide: **[`CONTRIBUTING.md`](CONTRIBUTIN
 
 ### If you found this helpful, please consider giving it a ⭐!
 
-<img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="400" />
+
 
 </div>
 
@@ -536,8 +526,6 @@ The GitHub repositories are arranged by platform and project area for easier nav
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" />
 
 <p align="center"><strong>Splunk SOC Analyst Lab 2.0</strong> · 21 dashboards · 107,700 synthetic events · Cloud and on-prem telemetry</p>
 
